@@ -48,17 +48,18 @@ http://127.0.0.1:8081/
 
 ## Menu Updates
 
-The menu includes five November 2026 menu weeks (56 lunch sets) and December 7–11, 2026 (14 lunch sets). Each week links to its original menu image. Use the week selector to switch weeks. Luca, Noah, and parent choices are stored separately for each week. Earlier August choices remain in browser storage under their previous key.
+The menu includes five November 2026 menu weeks (56 lunch sets), December 7–11, 2026 (14 lunch sets), and four January 2027 menu weeks (Jan 4–29, 59 lunch sets). Each week links to its original menu image. Use the week selector to switch weeks. Luca, Noah, and parent choices are stored separately for each week. Earlier August choices remain in browser storage under their previous key.
 
 - November 2: Schoolwide PD (no class).
 - November 26: Thanksgiving festival menu plus a vegetarian set.
 - November 27: Thanksgiving holiday.
 - November 30: Monday only. No meals were supplied for December 1–4.
 - December 11: combined Christmas set and a vegetarian set.
+- January 29, 2027: combined Chinese New Year set and a vegetarian festival set.
 
 `menu-data.js` holds `MENU_WEEKS` and `ALL_MENU_ITEMS`. Keep each meal ID unique by date and set. Source images live in `assets/source/`; AI-generated realistic food images live in `assets/food/` and are labelled as AI food visualizations.
 
-Nutrition and allergens follow the source as printed. Nov 6 Western nutrition repeats Nov 3 Western values in the source; Nov 18 Western has 343 kcal in English and 341 kcal in Chinese (English value displayed). No soup is listed for Nov 25 Asian or Western. Card notes and source links preserve these details for review. Food imagery was replaced with individual photorealistic food images, compressed to WebP; images show menu concepts rather than actual school servings. The storage keys and meal IDs are unchanged, preserving saved picks. Chinese text is normalized for readability, using the English dish description where the photograph is unclear.
+Nutrition and allergens follow the source as printed. Nov 6 Western nutrition repeats Nov 3 Western values in the source; Nov 18 Western has 343 kcal in English and 341 kcal in Chinese (English value displayed); Jan 21, 2027 Vegetarian has 2.8g fat in English and 0.1g in Chinese (English value displayed). No soup is listed for Nov 25 Asian or Western. Card notes and source links preserve these details for review. Food imagery was replaced with individual photorealistic food images, compressed to WebP; images show menu concepts rather than actual school servings. The storage keys and meal IDs are unchanged, preserving saved picks. Chinese text is normalized for readability, using the English dish description where the photograph is unclear.
 
 When updating menus, change the versioned script/style URLs in `index.html` and `sw.js`, update the service-worker cache name, and run `npm run check`. The service worker precaches all current menu weeks for offline use.
 
