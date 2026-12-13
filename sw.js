@@ -1,11 +1,11 @@
-importScripts('./menu-data.js?v=menu-202701-v8');
-const CACHE_NAME = 'aisg-lunch-picker-menu-202701-v8';
+importScripts('./menu-data.js?v=menu-202701-v9');
+const CACHE_NAME = 'aisg-lunch-picker-menu-202701-v9';
 const APP_ASSETS = [
-  './', './index.html', './styles.css?v=menu-202701-v8',
-  './app.js?v=menu-202701-v8', './menu-data.js?v=menu-202701-v8',
+  './', './index.html', './styles.css?v=menu-202701-v9',
+  './app.js?v=menu-202701-v9', './menu-data.js?v=menu-202701-v9',
   './manifest.webmanifest', './icons/icon-180.png', './icons/icon-192.png',
-  './sync-config.js?v=menu-202701-v8', './sync-crypto.js?v=menu-202701-v8',
-  './sync-client.js?v=menu-202701-v8', './sync-ui.js?v=menu-202701-v8',
+  './sync-config.js?v=menu-202701-v9', './sync-crypto.js?v=menu-202701-v9',
+  './sync-client.js?v=menu-202701-v9', './sync-ui.js?v=menu-202701-v9',
   './icons/icon-512.png', './icons/icon-maskable-512.png',
   ...MENU_WEEKS.map((week) => './' + week.source),
   ...ALL_MENU_ITEMS.map((item) => './' + item.image)
